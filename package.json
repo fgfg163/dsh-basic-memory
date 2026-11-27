@@ -1,0 +1,52 @@
+{
+  "name": "@fgfg163/dsh-basic-memory",
+  "version": "0.1.0",
+  "description": "Captures and recalls DSH conversations through a Basic Memory knowledge base: one transcript note per workspace per day, appended live, plus per-turn recall injection. The capture/recall halves Basic Memory ships for Claude Code, Codex, Pi and OpenClaw, which DSH has no equivalent of.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README_ZH.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "basic-memory",
+    "memory",
+    "capture",
+    "transcript",
+    "markdown"
+  ],
+  "license": "Apache-2.0",
+  "author": "fgfg163",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fgfg163/dsh-basicmemory-capture.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@fgfg163/dsh-prompt-slot": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@fgfg163/dsh-prompt-slot": {
+      "optional": true
+    }
+  }
+}

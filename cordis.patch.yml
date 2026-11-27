@@ -1,0 +1,24 @@
+# Bundle patch for @fgfg163/dsh-basic-memory.
+#
+# Mounts the row only. Every tunable lives in the plugin's settings form, or in
+# this row if a deployment wants to pin it in YAML — an explicit value here
+# outranks the built-in default.
+#
+# The URL below is the Basic Memory MCP endpoint. It is repeated here so the
+# plugin works in a profile that has this bundle but not a separate MCP client
+# row (this plugin speaks MCP directly and does not depend on dsh-mcp-client).
+#
+# `recall.enabled` stays false here on purpose: enabling it turns on a network
+# round trip on every turn, and that is a decision for the settings page rather
+# than a default inherited by an install.
+- insert:
+    - id: fgfg163-basic-memory
+      name: '@fgfg163/dsh-basic-memory'
+      config:
+        url: 'http://100.120.120.160:8765/mcp'
+        project: 'main'
+        capture:
+          enabled: true
+        recall:
+          enabled: false
+          excludeTypes: 'transcript'
