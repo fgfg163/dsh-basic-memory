@@ -1,5 +1,7 @@
 # @fgfg163/dsh-basic-memory
 
+> **⚠️ Deprecated — the author no longer uses dsh-basic-memory. This repository is kept for reference only.**
+
 Capture and recall for [Basic Memory](https://basicmemory.com) inside [DeepSeek Harness](https://github.com/deepseek-ai/dsh): one transcript note per workspace per day, written as you talk, plus per-turn recall injected from the knowledge base.
 
 ## Why this exists

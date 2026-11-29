@@ -1,5 +1,7 @@
 # @fgfg163/dsh-basic-memory
 
+> **⚠️ 作者已放弃使用 dsh-basic-memory，本仓库代码仅供参考。**
+
 [DeepSeek Harness](https://github.com/deepseek-ai/dsh) 上的 [Basic Memory](https://basicmemory.com) 采集与召回：每个工作区每天一个会话笔记，边说边写；外加每轮从知识库召回并注入。
 
 > English: [README.md](README.md)
